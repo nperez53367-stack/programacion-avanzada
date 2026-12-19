@@ -1,0 +1,6 @@
+﻿  linmain.cpp
+  utimain.cpp
+  Generando código...
+linmain.obj : error LNK2005: ya se definió main en dymain.obj
+utimain.obj : error LNK2005: ya se definió main en dymain.obj
+C:\Users\natyj\OneDrive\Documents\topicos de progra\Ejercicios_Templates_DynamicArray_LinkedList\x64\Debug\Ejercicios_Templates_DynamicArray_LinkedList.exe : fatal error LNK1169: se encontraron uno o más símbolos definidos simultáneamente

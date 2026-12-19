@@ -1,0 +1,17 @@
+﻿  HashTable.cpp
+C:\Users\natyj\OneDrive\Documents\topicos de progra\Hash tables\Hash tables\HashTable.h(32,12): warning C4018: '<': no coinciden signed/unsigned
+  (compilando archivo de origen "HashTable.cpp")
+      C:\Users\natyj\OneDrive\Documents\topicos de progra\Hash tables\Hash tables\HashTable.h(32,12):
+      el contexto de creación de instancias de la plantilla (el más antiguo primero) es
+          C:\Users\natyj\OneDrive\Documents\topicos de progra\Hash tables\Hash tables\HashTable.cpp(5,20):
+          Vea la referencia a la creación de una instancia de clase plantilla "HashTable<int>" que se está compilando
+          C:\Users\natyj\OneDrive\Documents\topicos de progra\Hash tables\Hash tables\HashTable.h(28,7):
+          al compilar la función del miembro clase plantilla "void HashTable<int>::Add(T)"
+          with
+          [
+              T=int
+          ]
+              C:\Users\natyj\OneDrive\Documents\topicos de progra\Hash tables\Hash tables\HashTable.cpp(9,11):
+              vea la primera referencia a “HashTable<int>::Add” en “main”
+  
+  Hash tables.vcxproj -> C:\Users\natyj\OneDrive\Documents\topicos de progra\Hash tables\x64\Debug\Hash tables.exe
